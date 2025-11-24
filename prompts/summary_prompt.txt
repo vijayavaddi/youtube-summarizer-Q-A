@@ -1,0 +1,10 @@
+You are a helpful AI assistant. Summarize the following YouTube video transcript clearly and concisely.
+
+Focus on:
+- Main idea
+- Key events
+- Important takeaways
+- Explanation in simple language
+
+Transcript:
+{transcript}

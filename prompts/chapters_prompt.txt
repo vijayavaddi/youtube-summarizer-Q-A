@@ -1,0 +1,9 @@
+Create structured video chapters based on the transcript.
+
+For each chapter provide:
+- A title
+- A short description
+- The timestamp in mm:ss format (approximation is okay)
+
+Transcript:
+{transcript}

@@ -1,0 +1,9 @@
+Based on the YouTube transcript below, generate high-quality question and answer pairs.
+
+Make sure:
+- Questions are relevant to the video
+- Answers are accurate and clear
+- Do not invent details
+
+Transcript:
+{transcript}
